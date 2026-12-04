@@ -24,6 +24,12 @@
     <aside class="sidebar" id="sidebar">
       <div class="explorer-head">EXPLORATEUR · <span id="fileCount"></span> fichiers</div>
       <nav id="tree"></nav>
+      <details class="tip prof-tip">
+        <summary><strong>💡 Astuce du prof : « jusqu'à » n'existe pas en C</strong></summary>
+        <p>En algo on écrit <em>répéter … jusqu'à (condition)</em>. En C il n'y a que <em>tant que</em> (<code>while</code>, <code>do … while</code>) : on garde la boucle et on <strong>inverse la condition</strong>.</p>
+        <p class="mono">répéter … jusqu'à (x == 0)<br>→ do { … } while (x != 0);</p>
+        <p>Pour inverser : <code>==</code>↔<code>!=</code>, <code>&lt;</code>↔<code>&gt;=</code>, <code>&gt;</code>↔<code>&lt;=</code>, et <code>&amp;&amp;</code>↔<code>||</code> (en inversant chaque morceau). Dans le doute : <code>while (!(condition))</code>.</p>
+      </details>
       <div class="sidebar-foot" id="sidebarFoot"></div>
     </aside>
     <div class="backdrop" id="backdrop"></div>

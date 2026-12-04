@@ -2,8 +2,7 @@
 
 > Tous les exercices et algorithmes du cours de **langage C**, rangés par jour de téléchargement, avec pour chacun un résumé et un conseil.
 
-🌐 **Site en ligne :** `https://<ton-pseudo>.github.io/algo-classe-c/`
-*(remplace `<ton-pseudo>` une fois GitHub Pages activé — voir plus bas)*
+🌐 **Site en ligne :** https://tibzog0.github.io/algo-classe-c/
 
 ---
 
@@ -24,6 +23,22 @@
 
 ---
 
+## 💡 L'astuce du prof : penser « tant que », pas « jusqu'à »
+
+En algorithmique on écrit souvent **répéter … jusqu'à (condition)**. Mais en C, **« jusqu'à » n'existe pas** : il n'y a que des boucles **« tant que »** (`while` et `do … while`).
+L'astuce : on garde la même boucle et on **inverse la condition**.
+
+| En algo | En C |
+|---------|------|
+| répéter … **jusqu'à** (`x == 0`) | `do { … } while (x != 0);` |
+| répéter … **jusqu'à** (`n >= 10`) | `do { … } while (n < 10);` |
+| répéter … **jusqu'à** (`ok == 1 ET essais > 3`) | `do { … } while (ok != 1 \|\| essais <= 3);` |
+
+Pour inverser : `==` ↔ `!=`, `<` ↔ `>=`, `>` ↔ `<=`, et `ET` (`&&`) ↔ `OU` (`||`) en inversant chaque morceau.
+Dans le doute, écris simplement `while (!(condition))`.
+
+---
+
 ## ▶️ Compiler et lancer un algo
 
 Les programmes sont écrits en C standard. Avec **gcc** :
@@ -40,6 +55,19 @@ gcc algos/2026-11-06_bases-du-c/08-imc.c -o imc -lm
 ---
 
 ## ➕ Ajouter un nouveau cours
+
+### Le plus simple : depuis le site GitHub (rien à installer)
+
+1. Ouvre le dossier [`algos/`](algos/) sur GitHub.
+2. Clique sur **Add file → Upload files**.
+3. Glisse-dépose **un dossier** nommé `AAAA-MM-JJ_theme` (ex. `2026-12-11_recursivite`) contenant tes `.c`,
+   ou, pour ajouter un fichier à un jour existant, ouvre d'abord le dossier de ce jour puis *Upload files*.
+4. En bas, clique sur **Commit changes**.
+
+C'est tout : 1 à 2 minutes après, le site et la table ci-dessus sont à jour tout seuls (onglet **Actions** pour suivre).
+Pour corriger un fichier : ouvre-le sur GitHub, clique sur le ✏️ crayon, modifie, puis **Commit changes**.
+
+### Avec Git sur ton PC
 
 Zéro HTML à toucher, tout est automatique :
 
