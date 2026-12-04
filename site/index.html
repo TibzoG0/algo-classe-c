@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Algos de la classe — Langage C</title>
-  <meta name="description" content="Tous les algorithmes du cours de langage C, classés par jour." />
+  <title>algos.c — Les algos de la classe</title>
+  <meta name="description" content="Tous les algorithmes du cours de langage C, façon éditeur de code." />
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+  <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
+  <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-light.min.css" disabled />
 </head>
 <body>
-  <header class="hero">
-    <h1>🧮 Algos de la classe</h1>
-    <p>Tous les exercices et algorithmes du cours de langage&nbsp;C, rangés par jour. Cherche, filtre, copie — tout est là.</p>
-    <div class="stats" id="stats"></div>
+  <header class="topbar">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    <div class="brand"><span class="dot-c">●</span> algos<span class="brand-ext">.c</span></div>
+    <div class="search-box">
+      <span class="search-ic">⌕</span>
+      <input type="search" id="search" placeholder="Rechercher un fichier, une notion, du code…" />
+    </div>
+    <button class="icon-btn" id="themeToggle" aria-label="Changer de thème" title="Thème clair / sombre">🌙</button>
   </header>
 
-  <div class="toolbar">
-    <div class="toolbar-inner">
-      <input type="search" id="search" class="search" placeholder="🔎 Rechercher un algo (nom, description, code…)" />
-      <div class="chips" id="chips"></div>
-    </div>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="explorer-head">EXPLORATEUR · <span id="fileCount"></span> fichiers</div>
+      <nav id="tree"></nav>
+      <div class="sidebar-foot" id="sidebarFoot"></div>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <main class="editor" id="editor"></main>
   </div>
-
-  <main id="content"></main>
-
-  <footer>
-    Généré automatiquement depuis le dossier <code>algos/</code> · <span id="gen"></span><br />
-    Pour ajouter un cours : dépose un dossier <code>AAAA-MM-JJ_theme/</code> et pousse sur GitHub.
-  </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
   <script src="manifest.js"></script>

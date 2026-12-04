@@ -24,7 +24,7 @@ function prettify(slug) {
 }
 
 function titleFromFile(name) {
-  return prettify(name.replace(/\.c$/, "").replace(/^\d+-/, ""));
+  return prettify(name.replace(/\.[ch]$/, "").replace(/^\d+-/, ""));
 }
 
 function dateLabel(iso) {
@@ -52,13 +52,14 @@ const days = dayDirs.map(dir => {
   }
 
   const algos = fs.readdirSync(full)
-    .filter(f => f.endsWith(".c"))
+    .filter(f => f.endsWith(".c") || f.endsWith(".h"))
     .sort()
     .map(f => {
       const code = fs.readFileSync(path.join(full, f), "latin1"); // accents -> UTF-8 à l'écriture
       const m = meta[f] || {};
       return {
         file: f,
+        ext: f.endsWith(".h") ? "h" : "c",
         title: m.title || titleFromFile(f),
         desc: m.desc || "",
         tip: m.tip || "",

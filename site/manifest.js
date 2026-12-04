@@ -1,7 +1,7 @@
 window.ALGO_DATA = {
-  "generatedAt": "2026-12-04T13:17:22.896Z",
-  "totalAlgos": 24,
-  "totalDays": 6,
+  "generatedAt": "2026-12-04T13:31:29.626Z",
+  "totalAlgos": 29,
+  "totalDays": 7,
   "days": [
     {
       "date": "2026-12-04",
@@ -11,6 +11,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "tableau-menu-avec-tri.c",
+          "ext": "c",
           "title": "Tableau : menu avec tri",
           "desc": "Même menu que l'exercice précédent, complété par une fonction swapper() et un tri par sélection (choix 8).",
           "tip": "Le tri réutilise swapper(i, j, element) : factoriser l'échange dans une fonction évite les répétitions.",
@@ -19,11 +20,65 @@ window.ALGO_DATA = {
         },
         {
           "file": "tableau-menu.c",
+          "ext": "c",
           "title": "Tableau : menu complet",
           "desc": "Remplit un tableau de 50 valeurs aléatoires et propose un menu : nième élément, nombres pairs, somme, min/max, insertion en queue, nombres premiers, échange de deux cases.",
           "tip": "Dans certains printf, &d est une faute de frappe pour %d — à corriger pour un affichage correct.",
           "code": "#define _CRT_SECURE_NO_WARNINGS\r\n#include <stdio.h>\r\n#include <stdlib.h>\r\n#include <math.h>\r\n#include <time.h>\r\n\r\nint main()\r\n{\r\n    srand(time(NULL));\r\n    int i = 0;\r\n    int a, b, temp;\r\n    int choix = 0, dernier = 0, num, somme, max, min, premier, d;\r\n    int element[100];\r\n    // alimenter mon tableau de valeur aléatoires\r\n    for(int i = 0; i <= 49; i++)\r\n    {\r\n        element[i]= (rand()%1000)+1;\r\n        dernier=i;\r\n    }\r\n\r\n    while(choix != 10)\r\n    {\r\nprintf(\"Afficher le nieme element : Taper 1 \\n\");\r\nprintf(\"Afficher les nombres pairs : Taper 2  \\n\");\r\nprintf(\"Afficher la somme des éléments : Taper 3  \\n\");\r\nprintf(\"Afficher les valeurs maxi et mini : Taper 4  \\n\");\r\nprintf(\"Insérer un élément en queue : Taper 5  \\n\");\r\nprintf(\"Afficher les nombres premiers : Taper 6 \\n\");\r\nprintf(\"Inverser deux valeurs dans le tableau à partir de leur place : Taper 7 \\n\");\r\nprintf(\"Trier le tableau et afficher la liste : Taper 8 \\n\");\r\nprintf(\"Afficher la liste : Taper 9 \\n\");\r\nprintf(\"Pour quitter : Taper 10 \\n\");\r\n\r\n        scanf(\"%d\",&choix);\r\n        switch(choix)\r\n        {\r\n        case 1 :\r\n            printf(\"Entrer le numero de l'element : \");\r\n            scanf(\"%d\", &num);\r\n            if (num > dernier)\r\n                printf(\"Overflow : depassemenent de capacité....\\n\\n\");\r\n            else\r\n                printf(\"element %d est de  : %d \\n\\n\", num, element[num]);\r\n\r\n\r\n            break;\r\n        case 2 :\r\n            printf(\"\\n\");\r\n            printf(\"les nombres pairs : \\n\");\r\n            for (i = 0; i <= dernier; i++)\r\n            {\r\n                if (element[i] % 2 == 0)\r\n                    printf(\"%d \", element[i]);\r\n            }\r\n            printf(\"\\n\");\r\n            printf(\"\\n\");\r\n            break;\r\n        case 3 :\r\n            printf(\"\\n\");\r\n            somme = 0;\r\n            for (i = 0; i <= dernier; i++)\r\n            {\r\n                somme = somme + element[i];\r\n            }\r\n            printf(\"La somme des elements est : &d \\n\\n\", somme);\r\n            break;\r\n        case 4 :\r\n            max = element[0];\r\n            min = element[0];\r\n            for (i = 1; i <= dernier; i++)\r\n            {\r\n                if (element[i] > max)\r\n                    max = element[i];\r\n                if (element[i] < min)\r\n                    min = element[i];\r\n            }\r\n            printf(\"La valeur min du tableau est : &d \\n\\n\", min);\r\n            printf(\"La valeur max du tableau est : &d \\n\\n\", max);\r\n            break;\r\n        case 5 :\r\n            if (dernier == 99)\r\n            {\r\n                printf(\"Overflow : le tableau est plein \\n\\n\");\r\n            }\r\n            else\r\n            {\r\n                printf(\"Entrer la valeur a ajouter : \");\r\n                scanf(\"%d\", &num);\r\n                dernier = dernier + 1;\r\n                element[dernier] = num;\r\n                printf(\"La valeur %d a ete ajoutee a la place %d \\n\\n\", num, dernier);\r\n            }\r\n            break;\r\n        case 6:\r\n            printf(\"Les nombres premiers : \");\r\n            for (i = 0; i <= dernier; i++)\r\n            {\r\n                premier = 1;\r\n\r\n                if (element[i] < 2)\r\n                {\r\n                    premier = 0;\r\n                }\r\n\r\n                for (d = 2; d < element[i]; d++)\r\n                {\r\n                    if (element[i] % d == 0)\r\n                    {\r\n                        premier = 0;\r\n                    }\r\n                }\r\n\r\n                if (premier == 1)\r\n                {\r\n                    printf(\"%d \", element[i]);\r\n                }\r\n            }\r\n            printf(\"\\n\\n\");\r\n            break;\r\n        case 7 :\r\n            printf(\"Entrer la premiere place : \");\r\n            scanf(\"%d\", &a);\r\n            printf(\"Entrer la deuxieme place : \");\r\n            scanf(\"%d\", &b);\r\n\r\n            if (a > dernier)\r\n                printf(\"Overflow : depassement de capacite....\\n\\n\");\r\n            else if (b > dernier)\r\n                printf(\"Overflow : depassement de capacite....\\n\\n\");\r\n            else\r\n            {\r\n                temp = element[a];\r\n                element[a] = element[b];\r\n                element[b] = temp;\r\n                printf(\"Inversion faite \\n\\n\");\r\n            }\r\n            break;\r\n        case 8 :\r\n            break;\r\n        case 9 :\r\n            for(int i = 0; i <= dernier ; i++)\r\n                printf(\"element %d est de  : %d \\n\", i, element[i]);\r\n            break;\r\n        case 10 :\r\n                    printf(\"Merci de votre visite...\\n\");\r\n            break;\r\n        default :\r\n                    printf(\"Erreur de saisie\\n\");\r\n            break;\r\n        }\r\n    }\r\n    return 0;\r\n}\r\n",
           "lines": 154
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dateLabel": "4 décembre 2026",
+      "theme": "Tableau modulaire",
+      "slug": "2026-12-04_tableau-modulaire",
+      "algos": [
+        {
+          "file": "fonctions-tableau.c",
+          "ext": "c",
+          "title": "Fonctions de gestion du tableau",
+          "desc": "Les définitions des fonctions du projet : remplissage aléatoire (init), tri par sélection (trier), insertion triée, suppression avec compression, et affichage.",
+          "tip": "L'insertion décale les éléments pour garder le tableau trié ; swapper() factorise l'échange de deux cases.",
+          "code": "#include <stdio.h>\r\n#include <stdlib.h>\r\n#include <time.h>\r\n#include \"tableau3.h\"\r\n\r\nvoid swapper(int x , int y , int element[])\r\n{\r\n    int tempo;\r\n    tempo = element[x];\r\n    element[x]=element[y];\r\n    element[y]=tempo;\r\n}\r\n\r\nvoid init(int element[], int *dernier)\r\n{\r\n    srand(time(NULL));\r\n    for(int i = 0; i<=49;i++)\r\n    {\r\n      element[i]= (rand()%1000)+1;\r\n      *dernier = i;\r\n    }\r\n}\r\nvoid trier(int element[] , int dernier)\r\n{\r\n    for(int i = 0; i<= dernier-1; i++)\r\n    {\r\n        for(int j = i+1; j<=dernier; j++ )\r\n        {\r\n            if(element[i] > element[j])\r\n            {\r\n                swapper(i, j, element);\r\n            }\r\n        }\r\n    }\r\n\r\n\r\n}\r\nvoid lister(int element[] , int dernier)\r\n{\r\n    for(int i = 0; i<=dernier;i++)\r\n    {\r\n      printf(\"element %d : %d \\n\",i,element[i]);\r\n\r\n    }\r\n}\r\nvoid afficheelem(int element[] , int dernier)\r\n{\r\n    int indice;\r\n    printf(\"Entrer indice d'un element : \");\r\n    scanf(\"%d\", &indice);\r\n    if( indice > dernier)\r\n    {\r\n        printf(\"Overflow\\n\\n\");\r\n    }\r\n    else\r\n    {\r\n        printf(\"element %d : %d \\n\\n\",indice,element[indice]);\r\n    }\r\n}\r\nvoid inserer(int valeur, int element[],int *dernier)\r\n{\r\n    int index = 0;\r\n    while(valeur > element[index])\r\n    {\r\n        index++;\r\n    }\r\n    *dernier = *dernier + 1;\r\n    for(int i = *dernier; i >= index; i--)\r\n    {\r\n        element[*dernier]=element[*dernier-1];\r\n    }\r\n    element[index]= valeur;\r\n}\r\n\r\nvoid supprimer(int indice,int element[],int *dernier)\r\n{\r\n    for(int i = indice; i <= *dernier; i++)\r\n        element[i]= element[i+1];\r\n    *dernier = *dernier - 1;\r\n}\r\n\r\n\r\n\r\n",
+          "lines": 84
+        },
+        {
+          "file": "menu-tableau-modulaire.c",
+          "ext": "c",
+          "title": "Menu principal (projet modulaire)",
+          "desc": "Programme principal d'un projet « tableau » réparti sur plusieurs fichiers : il inclut tableau3.h et appelle les fonctions définies ailleurs (init, trier, insérer, supprimer, lister…).",
+          "tip": "Compile les deux .c ensemble : gcc menu-tableau-modulaire.c fonctions-tableau.c -o prog",
+          "code": "#include <stdio.h>\r\n#include <stdlib.h>\r\n#include \"tableau3.h\"\r\n\r\nint main()\r\n{\r\n        int element[100],choix =0, dernier, valeur, indice;\r\n        // initialise le tableau avec 50 entiers aléatoires de 1 à 1000\r\n        init(element, &dernier);\r\n\r\n        // je trie le tableau\r\n        trier(element , dernier);\r\n\r\n        /* 130 = é\r\n          133 = à\r\n          138 = è\r\n          135 = ç\r\n          136 = ê  */\r\n    while(choix != 10)\r\n    {\r\n        printf(\"Afficher le nieme %cl%cment : Taper 1  \\n\",130,130);\r\n        printf(\"Inserer un nouvel %cl%cment dans la liste tri%ce (%c sa place) : Taper 2 \\n\",130,130,130,133);\r\n       \tprintf(\"Supprimer un %cl%cment  dans la liste avec compression de la liste: Taper 3  \\n\",130,130);\r\n      \tprintf(\"Chercher un %cl%cment  de facon s%cquentielle et afficher sa place dans le tableau : Taper 4  \\n\",130,130,130);\r\n        printf(\"Chercher un %cl%cment  de facon dichotomique et afficher sa place dans le tableau : Taper 5 \\n\",130,130);\r\n        printf(\"Lister les %cl%cments  : Taper 6 \\n\",130,130);\r\n        printf(\"Afficher vrai ou faux si un nombre entre au clavier existe : Taper 7  \\n\");\r\n        printf(\"Pour quitter : Taper 9 \\n\");\r\n\r\n        printf(\"Votre choix : \");\r\n        scanf(\"%d\", &choix);\r\n        switch(choix)\r\n        {\r\n        case 1 :\r\n            afficheelem(element, dernier);\r\n            break ;\r\n        case 2 :\r\n            printf(\"Entre une nouvelle valeur\");\r\n            scanf(\"%d\", &valeur);\r\n            inserer(valeur, element, &dernier);\r\n\r\n            break ;\r\n        case 3 :\r\n            printf(\"Entre indice d'une valeur\");\r\n            scanf(\"%d\", &indice);\r\n            supprimer(indice, element, &dernier);\r\n\r\n            break ;\r\n        case 4 :\r\n\r\n            break ;\r\n        case 5 :\r\n\r\n            break ;\r\n        case 6 :\r\n            lister(element, dernier);\r\n\r\n            break ;\r\n        case 7 :\r\n\r\n\r\n            break ;\r\n ;\r\n        case 9 :\r\n           printf(\"Merci de votre visite...\\n\");\r\n            break ;\r\n\r\n        default :\r\n            printf(\"Erreur de saisie...\\n\");\r\n            break;\r\n        }\r\n    }\r\n    return 0;\r\n}\r\n",
+          "lines": 75
+        },
+        {
+          "file": "saisie.c",
+          "ext": "c",
+          "title": "Saisie clavier robuste (fonctions)",
+          "desc": "Plusieurs façons de lire une saisie clavier proprement (getchar, fgets, vidage du buffer) et d'en extraire un entier ou un flottant.",
+          "tip": "saisie3() avec fgets est la méthode la plus sûre ; vider le buffer stdin évite les bugs classiques de scanf.",
+          "code": "#include <stdio.h>\r\n#include <stdlib.h>\r\n#include <string.h>\r\n\r\nvoid saisie(char *ad)//je ne recommande pas\r\n{\r\n    int i = 0;\r\n    char c;\r\n\r\n   c=getchar();\r\n   // fseek(stdin,0,SEEK_END);// vide le buffer\r\n   do {\r\n       if (c != 10)\r\n       {\r\n        ad[i]=c;\r\n        i++;\r\n       }\r\n    } while((c=getchar())!= '\\n' ) ;//end of file\r\n    ad[i]='\\0';\r\n}\r\n\r\nvoid saisie2(char *ad)\r\n{\r\n\r\n    int i = 0;\r\n    char c;\r\n\r\n    fseek(stdin,0,SEEK_END);// vider le buffer stdin\r\n    while((c=getchar())!= '\\n' && c!=EOF) //end of file\r\n    {\r\n        ad[i]=c;\r\n        i++;\r\n    }\r\n\r\n    ad[i]='\\0';\r\n\r\n}\r\n\r\nint saisie3(char *ad, int longueur)\r\n{\r\n    char *positionEntree;\r\n    fseek(stdin,0,SEEK_END);// vide le buffer stdin\r\n    // On lit le texte saisi au clavier\r\n    if (fgets(ad, longueur, stdin) != NULL)  // Pas d'erreur de saisie ?\r\n    {\r\n        positionEntree = strchr(ad, '\\n'); // On recherche l'\"Entrée\"\r\n        if (positionEntree != NULL) // Si on a trouvé le retour à la ligne\r\n        {\r\n            *positionEntree = '\\0'; // On remplace ce caractère par \\0\r\n        }\r\n        return 1; // On renvoie 1 si la fonction s'est déroulée sans erreur\r\n    }\r\n    else\r\n    {\r\n        return 0; // On renvoie 0 s'il y a eu une erreur\r\n    }\r\n}\r\nint saisienumint()\r\n{\r\n    char nombre[10]=\"\\0\";\r\n    int i = 0;\r\n    char c;\r\n    int x;\r\n    rewind(stdin);\r\n    printf(\"Votre choix : \");\r\n\r\n    while((c=getchar())!= '\\n' && c!=EOF) //end of file\r\n    {\r\n        //if( c == 46 || (c >= 48 && c <= 57)) pour es flottants\r\n        if( c >= 48 && c <= 57)\r\n        {\r\n            nombre[i]=c;\r\n            i++;\r\n        }\r\n    }\r\n\r\n    nombre[i]='\\0';\r\n\r\n    //printf(\"Valeur entiere %i \\n\", (int) atoll(s));\r\n    //     printf(\"Valeur flottante : %4.2f\\n\" ,atof(s));\r\n    //    printf(\"Valeur flottante : %4.8f\\n\" ,strtof(s, NULL));\r\n\r\n    x= (int)atoll(nombre);\r\n    return(x);\r\n\r\n  }\r\n\r\nfloat saisienumfloat()\r\n{\r\n    char nombre[10]=\"\\0\";\r\n    int i = 0;\r\n    char c;\r\n    float x;\r\n    rewind(stdin);\r\n    printf(\"Votre choix : \");\r\n\r\n    while((c=getchar())!= '\\n' && c!=EOF) //end of file\r\n    {\r\n        if( c == 46 || (c >= 48 && c <= 57))\r\n\r\n        {\r\n            nombre[i]=c;\r\n            i++;\r\n        }\r\n    }\r\n\r\n    nombre[i]='\\0';\r\n\r\n    //printf(\"Valeur entiere %i \\n\", (int) atoll(s));\r\n    //     printf(\"Valeur flottante : %4.2f\\n\" ,atof(s));\r\n    //    printf(\"Valeur flottante : %4.8f\\n\" ,strtof(s, NULL));\r\n\r\n    x= (int)atof(nombre);\r\n    return(x);\r\n\r\n  }\r\n",
+          "lines": 117
+        },
+        {
+          "file": "saisie.h",
+          "ext": "h",
+          "title": "En-tête : prototypes de saisie",
+          "desc": "Déclare les prototypes des fonctions de saisie.",
+          "tip": "Ici l'en-tête fait #include \"saisie.c\", ce qui est inhabituel : normalement un .h ne contient que des prototypes, pas le code du .c.",
+          "code": "#ifndef SAISIE_H_INCLUDED\r\n#define SAISIE_H_INCLUDED\r\n#include \"saisie.c\"\r\n\r\nvoid saisie(char *ad);\r\nvoid saisie2(char *ad);\r\nint saisie3(char *ad, int longueur);\r\nint saisienumint();\r\nfloat saisienumfloat();\r\n\r\n#endif // SAISIE_H_INCLUDED\r\n",
+          "lines": 12
+        },
+        {
+          "file": "tableau3.h",
+          "ext": "h",
+          "title": "En-tête : prototypes du tableau",
+          "desc": "Fichier d'en-tête (.h) qui déclare les prototypes des fonctions du tableau. Chaque .c l'inclut pour connaître ces fonctions.",
+          "tip": "Le garde #ifndef / #define / #endif évite que l'en-tête soit inclus deux fois.",
+          "code": "#ifndef TABLEAU3_H_INCLUDED\r\n#define TABLEAU3_H_INCLUDED\r\n\r\nvoid init(int element[], int *dernier);\r\nvoid trier(int element[] , int dernier);\r\nvoid lister(int element[] , int dernier);\r\nvoid swapper(int x , int y , int element[]);\r\nvoid afficheelem(int element[] , int dernier);\r\nvoid inserer(int valeur, int element[],int *dernier);\r\nvoid supprimer(int indice,int element[],int *dernier);\r\n\r\n#endif // TABLEAU3_H_INCLUDED\r\n",
+          "lines": 13
         }
       ]
     },
@@ -35,6 +90,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "factorielle-avec-prototypes.c",
+          "ext": "c",
           "title": "Mêmes fonctions, avec prototypes",
           "desc": "Version identique à la précédente, mais avec les prototypes déclarés en haut et les définitions placées après le main — la bonne pratique.",
           "tip": "Déclarer les prototypes avant main permet de définir les fonctions dans n'importe quel ordre.",
@@ -43,6 +99,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "factorielle-et-procedures.c",
+          "ext": "c",
           "title": "Factorielle, sommes et proba (fonctions)",
           "desc": "Menu illustrant fonctions et procédures : factorielle, somme d'une suite, somme des pairs/impairs, et calcul d'une probabilité (combinaison).",
           "tip": "Une fonction renvoie une valeur (factorielle) ; une procédure (void) agit sans rien renvoyer.",
@@ -59,6 +116,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "calcul-tva-multichoix.c",
+          "ext": "c",
           "title": "Calcul de TVA (menu)",
           "desc": "Calcule un prix TTC selon un taux de TVA choisi dans un menu (5,5 % / 20 % / 33 %), avec gestion des erreurs de saisie.",
           "tip": "Un switch sur une variable « erreur » sépare proprement le calcul, l'erreur et la sortie.",
@@ -67,6 +125,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "conversion-base-vers-decimal.c",
+          "ext": "c",
           "title": "Conversion base → décimal",
           "desc": "Convertit une valeur d'une base quelconque vers le décimal, avec re-saisie automatique si un chiffre dépasse la base.",
           "tip": "strlen(valeur) ne doit être calculé qu'après la saisie : garde bien le calcul qui suit le scanf.",
@@ -83,6 +142,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "addition-binaire.c",
+          "ext": "c",
           "title": "Addition binaire",
           "desc": "Additionne deux nombres binaires bit à bit, de droite à gauche, en gérant la retenue.",
           "tip": "La retenue vaut 1 quand la somme d'une colonne atteint 2 ou 3 ; le code suppose les deux nombres de même longueur.",
@@ -91,6 +151,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "baseN-vers-decimal.c",
+          "ext": "c",
           "title": "Base N → décimal",
           "desc": "Généralise la conversion précédente à n'importe quelle base saisie par l'utilisateur.",
           "tip": "Fonctionne pour les bases ≤ 10 ; au-delà il faudrait gérer les chiffres-lettres A, B, C…",
@@ -99,6 +160,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "binaire-vers-decimal.c",
+          "ext": "c",
           "title": "Binaire → décimal",
           "desc": "Convertit une chaîne binaire en nombre décimal (somme des bits × 2^position), avec vérification que la saisie ne contient que des 0 et des 1.",
           "tip": "binaire[i] - 48 convertit le caractère '1' en entier 1 (48 est le code ASCII de '0').",
@@ -115,6 +177,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "juste-prix.c",
+          "ext": "c",
           "title": "Jeu du juste prix",
           "desc": "Devine un nombre tiré au hasard entre 1 et 1000 : le programme indique « trop grand » / « trop petit » et compte le nombre de coups.",
           "tip": "Appelle srand(time(NULL)) une seule fois au début pour un tirage différent à chaque lancement.",
@@ -123,6 +186,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "min-max-occurrences.c",
+          "ext": "c",
           "title": "Min, max et occurrences",
           "desc": "Saisit des nombres (0–20) et détermine le plus grand, le plus petit, et combien de fois chacun apparaît.",
           "tip": "Initialise maxi au plus bas et mini au plus haut possible pour que la première valeur les remplace.",
@@ -131,6 +195,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "table-multiplication.c",
+          "ext": "c",
           "title": "Table de multiplication",
           "desc": "Affiche la table d'un nombre (1–15) jusqu'à un rang choisi par l'utilisateur.",
           "tip": "La condition de contrôle while(table < 1 && table > 15) est toujours fausse : utilise || pour vraiment rejeter les saisies hors [1 ; 15].",
@@ -147,6 +212,7 @@ window.ALGO_DATA = {
       "algos": [
         {
           "file": "01-types-et-variables.c",
+          "ext": "c",
           "title": "Types et variables",
           "desc": "Découverte des types de base (int, long, float, double, char, chaîne) et de la correspondance caractère ↔ code ASCII. Montre l'affectation, l'incrémentation et l'arithmétique sur un caractère.",
           "tip": "Un char tient sur 1 octet : 'A' + 3 donne 'D', car on manipule en réalité son code ASCII (65 → 68).",
@@ -155,6 +221,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "02-division-et-modulo.c",
+          "ext": "c",
           "title": "Division euclidienne et modulo",
           "desc": "Différence entre division entière (32/10 = 3) et division décimale (32.0/10 = 3.2), et récupération du reste avec l'opérateur %.",
           "tip": "Dès qu'un seul opérande est un flottant (ex. 32.0), toute la division devient décimale.",
@@ -163,6 +230,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "03-cast-transtypage.c",
+          "ext": "c",
           "title": "Cast / transtypage",
           "desc": "Forcer le type d'une variable : (float)x / y pour obtenir un résultat décimal au lieu d'une division entière.",
           "tip": "7/5 vaut 1 en entier ; écris (float)7 / 5 pour obtenir 1.4.",
@@ -171,6 +239,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "04-fonctions-math.c",
+          "ext": "c",
           "title": "Fonctions mathématiques (math.h)",
           "desc": "Trigonométrie (sin, cos, tan, acos, asin), puissance, racine carrée, min/max, arrondis (ceil, floor) et constante M_PI.",
           "tip": "Pense à compiler avec -lm pour lier la bibliothèque mathématique.",
@@ -179,6 +248,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "05-operateurs-logiques.c",
+          "ext": "c",
           "title": "Opérateurs logiques et booléens",
           "desc": "En C il n'existe pas de vrai booléen : une comparaison renvoie 0 (faux) ou 1 (vrai). Usage de <, >, ==, !=, &&, ||, !.",
           "tip": "Un test comme x >= y peut s'afficher directement avec %d : il vaut 0 ou 1.",
@@ -187,6 +257,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "06-caractere-maj-min.c",
+          "ext": "c",
           "title": "Caractère : majuscule, minuscule ou autre",
           "desc": "Teste si un caractère saisi est une lettre majuscule (A–Z), minuscule (a–z) ou quelconque, par comparaison de codes ASCII.",
           "tip": "Les intervalles 'A'..'Z' et 'a'..'z' se testent directement car les codes ASCII se suivent.",
@@ -195,6 +266,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "07-pair-ou-impair.c",
+          "ext": "c",
           "title": "Pair ou impair",
           "desc": "Détermine la parité d'un entier à l'aide du modulo 2.",
           "tip": "a % 2 == 0 → pair. C'est le test de parité le plus courant.",
@@ -203,6 +275,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "08-imc.c",
+          "ext": "c",
           "title": "Calcul de l'IMC",
           "desc": "Calcule l'Indice de Masse Corporelle (poids / taille²) et affiche la catégorie correspondante (maigre, normal, surpoids…).",
           "tip": "pow(taille, 2) a besoin de math.h et de l'option -lm à la compilation.",
@@ -211,6 +284,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "09-maximum-4-nombres.c",
+          "ext": "c",
           "title": "Maximum de 4 nombres",
           "desc": "Trouve le plus grand de quatre valeurs par comparaisons successives (deux max partiels puis le max final).",
           "tip": "Découper en max1 / max2 puis max évite d'empiler trop de conditions imbriquées.",
@@ -219,6 +293,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "10-compteur-avec-pas.c",
+          "ext": "c",
           "title": "Compteur avec pas",
           "desc": "Affiche les valeurs entre deux bornes avec un pas donné, dans les deux sens (croissant ou décroissant).",
           "tip": "abs(pas) garantit un pas positif ; on choisit ensuite le sens selon l'ordre des bornes.",
@@ -227,6 +302,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "11-serie-harmonique.c",
+          "ext": "c",
           "title": "Série harmonique",
           "desc": "Calcule la somme 1 + 1/2 + 1/3 + … + 1/n avec une boucle for et une saisie contrôlée (n ≥ 1).",
           "tip": "Déclare i en float dans la boucle pour que 1/i reste une division décimale.",
@@ -235,6 +311,7 @@ window.ALGO_DATA = {
         },
         {
           "file": "12-equation-second-degre.c",
+          "ext": "c",
           "title": "Équation du second degré",
           "desc": "Résout ax² + bx + c = 0 : calcul du discriminant delta, puis des racines x1 et x2, ou message si pas de solution réelle.",
           "tip": "Si delta < 0, aucune racine réelle — teste-le avant d'appeler sqrt.",

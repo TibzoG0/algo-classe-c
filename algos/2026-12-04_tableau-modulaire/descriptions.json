@@ -1,0 +1,27 @@
+{
+  "menu-tableau-modulaire.c": {
+    "title": "Menu principal (projet modulaire)",
+    "desc": "Programme principal d'un projet « tableau » réparti sur plusieurs fichiers : il inclut tableau3.h et appelle les fonctions définies ailleurs (init, trier, insérer, supprimer, lister…).",
+    "tip": "Compile les deux .c ensemble : gcc menu-tableau-modulaire.c fonctions-tableau.c -o prog"
+  },
+  "fonctions-tableau.c": {
+    "title": "Fonctions de gestion du tableau",
+    "desc": "Les définitions des fonctions du projet : remplissage aléatoire (init), tri par sélection (trier), insertion triée, suppression avec compression, et affichage.",
+    "tip": "L'insertion décale les éléments pour garder le tableau trié ; swapper() factorise l'échange de deux cases."
+  },
+  "tableau3.h": {
+    "title": "En-tête : prototypes du tableau",
+    "desc": "Fichier d'en-tête (.h) qui déclare les prototypes des fonctions du tableau. Chaque .c l'inclut pour connaître ces fonctions.",
+    "tip": "Le garde #ifndef / #define / #endif évite que l'en-tête soit inclus deux fois."
+  },
+  "saisie.c": {
+    "title": "Saisie clavier robuste (fonctions)",
+    "desc": "Plusieurs façons de lire une saisie clavier proprement (getchar, fgets, vidage du buffer) et d'en extraire un entier ou un flottant.",
+    "tip": "saisie3() avec fgets est la méthode la plus sûre ; vider le buffer stdin évite les bugs classiques de scanf."
+  },
+  "saisie.h": {
+    "title": "En-tête : prototypes de saisie",
+    "desc": "Déclare les prototypes des fonctions de saisie.",
+    "tip": "Ici l'en-tête fait #include \"saisie.c\", ce qui est inhabituel : normalement un .h ne contient que des prototypes, pas le code du .c."
+  }
+}

@@ -14,6 +14,7 @@
 | Jour | Thème | Nb | Algorithmes |
 |------|-------|----|-------------|
 | **4 décembre 2026** | Tableaux | 2 | `Tableau : menu avec tri`, `Tableau : menu complet` |
+| **4 décembre 2026** | Tableau modulaire | 5 | `Fonctions de gestion du tableau`, `Menu principal (projet modulaire)`, `Saisie clavier robuste (fonctions)`, `En-tête : prototypes de saisie`, `En-tête : prototypes du tableau` |
 | **30 novembre 2026** | Fonctions et procedures | 2 | `Mêmes fonctions, avec prototypes`, `Factorielle, sommes et proba (fonctions)` |
 | **17 novembre 2026** | TVA et conversion | 2 | `Calcul de TVA (menu)`, `Conversion base → décimal` |
 | **16 novembre 2026** | Binaire et bases | 3 | `Addition binaire`, `Base N → décimal`, `Binaire → décimal` |
