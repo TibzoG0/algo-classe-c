@@ -4,28 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>algos.c — Les algos de la classe</title>
-  <meta name="description" content="Tous les algorithmes du cours de langage C, façon éditeur de code." />
+  <meta name="description" content="Tous les algorithmes du cours de langage C et les exercices du cahier, façon Visual Studio." />
   <link rel="stylesheet" href="style.css" />
-  <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" />
-  <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-light.min.css" disabled />
+  <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs2015.min.css" />
+  <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/vs.min.css" disabled />
 </head>
 <body>
   <header class="topbar">
-    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
-    <div class="brand"><span class="dot-c">●</span> algos<span class="brand-ext">.c</span></div>
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Afficher l'explorateur">☰</button>
+    <div class="brand"><span class="logo">C</span> algos<span class="brand-ext">.c</span></div>
     <div class="search-box">
       <span class="search-ic">⌕</span>
-      <input type="search" id="search" placeholder="Rechercher un fichier, une notion, du code…" />
+      <input type="search" id="search" placeholder="Rechercher un fichier, un exercice, du code…" aria-label="Rechercher" />
     </div>
-    <button class="icon-btn" id="themeToggle" aria-label="Changer de thème" title="Thème clair / sombre">🌙</button>
+    <button class="icon-btn" id="themeToggle" aria-label="Changer de thème" title="Thème clair / sombre">☾</button>
   </header>
 
   <div class="layout">
     <aside class="sidebar" id="sidebar">
-      <div class="explorer-head">EXPLORATEUR · <span id="fileCount"></span> fichiers</div>
-      <nav id="tree"></nav>
+      <div class="explorer-head">Explorateur de solutions</div>
+      <nav id="tree" role="tree"></nav>
       <details class="tip prof-tip">
-        <summary><strong>💡 Astuce du prof : « jusqu'à » n'existe pas en C</strong></summary>
+        <summary><strong>Astuce du prof : « jusqu'à » n'existe pas en C</strong></summary>
         <p>En algo on écrit <em>répéter … jusqu'à (condition)</em>. En C il n'y a que <em>tant que</em> (<code>while</code>, <code>do … while</code>) : on garde la boucle et on <strong>inverse la condition</strong>.</p>
         <p class="mono">répéter … jusqu'à (x == 0)<br>→ do { … } while (x != 0);</p>
         <p>Pour inverser : <code>==</code>↔<code>!=</code>, <code>&lt;</code>↔<code>&gt;=</code>, <code>&gt;</code>↔<code>&lt;=</code>, et <code>&amp;&amp;</code>↔<code>||</code> (en inversant chaque morceau). Dans le doute : <code>while (!(condition))</code>.</p>

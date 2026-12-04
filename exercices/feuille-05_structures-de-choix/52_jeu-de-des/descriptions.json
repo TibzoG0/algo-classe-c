@@ -1,0 +1,7 @@
+{
+  "jeu-de-des.c": {
+    "title": "Exercice 52 : jeu de des",
+    "desc": "L'ordinateur fait trois tirages de 1 a 6 et dessine chaque de avec un switch.",
+    "tip": "rand() % 6 + 1 donne un nombre entre 1 et 6."
+  }
+}

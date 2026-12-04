@@ -1,0 +1,7 @@
+{
+  "exo-tableau.c": {
+    "title": "Exercice 100 : tableau de 100 elements (menu)",
+    "desc": "Tableau de 100 nombres aleatoires (1 a 1000) et un menu : n-ieme element, pairs, somme, maxi, mini, recherche, nombres premiers, echange de deux cases.",
+    "tip": "Pour l'utilisateur les cases vont de 1 a 100, mais en C elles vont de 0 a 99 : d'ou le tab[n - 1]."
+  }
+}

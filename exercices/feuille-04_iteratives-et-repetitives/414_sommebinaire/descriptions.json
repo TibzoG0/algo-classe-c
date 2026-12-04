@@ -1,0 +1,7 @@
+{
+  "somme-binaire.c": {
+    "title": "Exercice 414 : somme binaire",
+    "desc": "Additionne deux nombres binaires (avec controle de saisie) et affiche le resultat en base 10 et en binaire.",
+    "tip": "Pense a remettre la puissance a 1 avant chaque nouvelle conversion."
+  }
+}

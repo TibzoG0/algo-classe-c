@@ -1,0 +1,12 @@
+{
+  "science.c": {
+    "title": "Exercice 79 : science (menu)",
+    "desc": "Menu : hypotenuse, distance entre deux points, distance d'un eclair, milles marins en km, avec des procedures et des pointeurs.",
+    "tip": "Passage par adresse : la procedure ecrit le resultat dans *hypo, la variable de main() est modifiee."
+  },
+  "science.h": {
+    "title": "Exercice 79 : prototypes (science.h)",
+    "desc": "Les prototypes des quatre procedures de l'exercice science.",
+    "tip": "Un .h contient les prototypes ; le code des fonctions reste dans le .c."
+  }
+}

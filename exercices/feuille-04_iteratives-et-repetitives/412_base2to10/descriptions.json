@@ -1,0 +1,7 @@
+{
+  "base2-vers-base10.c": {
+    "title": "Exercice 412 : base 2 vers base 10",
+    "desc": "Convertit un nombre binaire en decimal en verifiant qu'il ne contient que des 0 et des 1.",
+    "tip": "On lit la chaine de droite a gauche et la puissance de 2 double a chaque chiffre."
+  }
+}

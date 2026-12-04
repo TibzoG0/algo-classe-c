@@ -1,0 +1,7 @@
+{
+  "chercheur-d-or.c": {
+    "title": "Exercice 10 : chercheur d'or",
+    "desc": "Calcule le gain de la journee a partir du poids d'or recolte et du cours de l'or.",
+    "tip": "%0.2f affiche le resultat avec 2 chiffres apres la virgule, pratique pour de l'argent."
+  }
+}

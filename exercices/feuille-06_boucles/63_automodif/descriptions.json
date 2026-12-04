@@ -1,0 +1,7 @@
+{
+  "automodif.c": {
+    "title": "Exercice 63 : automodif",
+    "desc": "Affiche 10 11 12 13 14 15, puis 20 21 ... 25, etc. avec deux boucles imbriquees.",
+    "tip": "La boucle exterieure fait les lignes (dizaines), la boucle interieure les colonnes (unites)."
+  }
+}

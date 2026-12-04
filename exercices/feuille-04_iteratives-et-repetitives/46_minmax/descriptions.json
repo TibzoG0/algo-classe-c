@@ -1,0 +1,7 @@
+{
+  "minmax.c": {
+    "title": "Exercice 46 : min, max et nombre de fois",
+    "desc": "Plus grande et plus petite note (0 a 20) d'une suite terminee par une valeur negative, avec le nombre de fois ou elles apparaissent, sans tableau.",
+    "tip": "Quand une note bat le record, on remet le compteur a 1 ; quand elle l'egale, on fait +1."
+  }
+}

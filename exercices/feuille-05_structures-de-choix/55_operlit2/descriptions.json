@@ -1,0 +1,7 @@
+{
+  "operation-litterale-2.c": {
+    "title": "Exercice 55 : operation litterale 2",
+    "desc": "On tape le calcul d'un bloc (ex. 123+50) ; le programme le decoupe caractere par caractere et calcule.",
+    "tip": "chaine[i] - '0' (ou - 48) transforme le caractere '7' en nombre 7."
+  }
+}

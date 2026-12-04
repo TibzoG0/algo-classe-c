@@ -1,0 +1,7 @@
+{
+  "factosomme.c": {
+    "title": "Exercice 51 : factosomme",
+    "desc": "Menu : factorielle d'un nombre, somme de 0 a ce nombre, somme des nombres pairs, quitter.",
+    "tip": "La factorielle grandit tres vite : on la stocke dans un double pour depasser les limites d'un int."
+  }
+}

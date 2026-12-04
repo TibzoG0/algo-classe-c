@@ -1,0 +1,7 @@
+{
+  "table-while.c": {
+    "title": "Exercice 48 : table while",
+    "desc": "Affiche la table de T de 1 a N, T et N etant saisis au clavier.",
+    "tip": "Le compteur i sert a la fois de condition d'arret et de multiplicateur."
+  }
+}

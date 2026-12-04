@@ -1,0 +1,7 @@
+{
+  "integrale.c": {
+    "title": "Exercice 49 : integrale",
+    "desc": "Aire sous la courbe de x^n + b entre deux bornes, par la methode des rectangles, avec un pas dx saisi au clavier.",
+    "tip": "Plus dx est petit, plus le resultat est precis (mais plus la boucle fait de tours)."
+  }
+}

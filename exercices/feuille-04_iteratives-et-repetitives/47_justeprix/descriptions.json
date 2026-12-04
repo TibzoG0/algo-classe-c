@@ -1,0 +1,7 @@
+{
+  "juste-prix.c": {
+    "title": "Exercice 47 : juste prix",
+    "desc": "Le programme tire un nombre entre 1 et 1000 ; on propose des prix et il repond trop grand / trop petit jusqu'a la victoire.",
+    "tip": "srand(time(NULL)) une seule fois au debut, sinon on obtient toujours le meme nombre."
+  }
+}

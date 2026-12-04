@@ -1,0 +1,7 @@
+{
+  "bassin.c": {
+    "title": "Exercice 11 : bassin",
+    "desc": "Temps de remplissage d'un bassin demi-spherique (en heures, minutes, secondes) selon son diametre, le debit de remplissage et le debit de fuite.",
+    "tip": "Pour decouper des secondes en h/m/s, on passe en entier puis on utilise / et % (division et reste)."
+  }
+}

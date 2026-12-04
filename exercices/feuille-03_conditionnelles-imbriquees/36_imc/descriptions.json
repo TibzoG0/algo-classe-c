@@ -1,0 +1,7 @@
+{
+  "imc.c": {
+    "title": "Exercice 36 : IMC",
+    "desc": "Calcule l'IMC (poids / taille au carre) et donne le diagnostic : maigreur, normal, surpoids, obesite moderee, severe ou massive.",
+    "tip": "Version sans si imbriques : chaque intervalle est teste avec && (ex. imc >= 25 && imc < 30)."
+  }
+}

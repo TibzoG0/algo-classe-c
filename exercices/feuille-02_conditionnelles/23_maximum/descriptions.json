@@ -1,0 +1,7 @@
+{
+  "maximum.c": {
+    "title": "Exercice 23 : maximum de 4 nombres",
+    "desc": "Affiche le plus grand de quatre nombres saisis au clavier.",
+    "tip": "On part du premier nombre comme maximum provisoire, puis on le compare aux autres un par un."
+  }
+}

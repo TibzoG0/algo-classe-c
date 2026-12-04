@@ -1,0 +1,7 @@
+{
+  "tva-multichoix.c": {
+    "title": "Exercice 50 : TVA multichoix",
+    "desc": "Prix TTC selon le code TVA (5,5 %, 20 % ou 33 %), avec une remise de 20 % au-dela de 500 produits de luxe.",
+    "tip": "La remise s'applique toujours avant les taxes."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "compteurwhile.c": {
+    "title": "Exercice 40 : compteur while",
+    "desc": "Affiche les nombres de 1 a 10 avec une boucle while.",
+    "tip": "Une boucle while a besoin de 3 choses : initialisation, condition, incrementation."
+  }
+}

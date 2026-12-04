@@ -1,0 +1,7 @@
+{
+  "baseN-vers-base10.c": {
+    "title": "Exercice 412 : base N vers base 10",
+    "desc": "Convertit un nombre ecrit dans une base de 2 a 16 en decimal, en verifiant chaque chiffre.",
+    "tip": "Pour les lettres : c - 'A' + 10 donne 10 pour A, 11 pour B, etc."
+  }
+}

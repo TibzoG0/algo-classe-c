@@ -1,0 +1,7 @@
+{
+  "format-date.c": {
+    "title": "Exercice 53 : format de date",
+    "desc": "Transforme une date AAAA/MM/JJ en phrase : Nous sommes le 12 mars 1995.",
+    "tip": "On lit la chaine en partant de la fin et on s'arrete a chaque '/'."
+  }
+}

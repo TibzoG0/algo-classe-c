@@ -1,0 +1,7 @@
+{
+  "mecanique.c": {
+    "title": "Exercice 18 : mecanique (piece metallique)",
+    "desc": "Poids d'une piece metallique : rectangle avec un coin coupe en biais (angle alpha) et deux trous, selon l'epaisseur et la densite.",
+    "tip": "tan() travaille en radians : on convertit l'angle avec angle * 3.14159 / 180."
+  }
+}

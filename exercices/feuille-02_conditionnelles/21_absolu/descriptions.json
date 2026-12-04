@@ -1,0 +1,7 @@
+{
+  "absolu.c": {
+    "title": "Exercice 21 : valeur absolue",
+    "desc": "Difference de deux nombres A et B, toujours positive, sans utiliser abs() de math.h.",
+    "tip": "Attention au point-virgule apres un if : if (b > a); termine le if et le bloc suivant s'execute toujours."
+  }
+}

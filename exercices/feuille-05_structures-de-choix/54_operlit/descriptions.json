@@ -1,0 +1,7 @@
+{
+  "operation-litterale.c": {
+    "title": "Exercice 54 : operation litterale",
+    "desc": "Saisie de deux nombres et d'un operateur (+, -, *, /), puis affichage du resultat.",
+    "tip": "Mets un espace dans scanf(\" %c\", ...) pour ignorer la touche Entree restee dans le buffer."
+  }
+}

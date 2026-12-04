@@ -1,0 +1,7 @@
+{
+  "caractere.c": {
+    "title": "Exercice 31 : caractere",
+    "desc": "Indique si le caractere saisi est une majuscule, une minuscule ou ni l'un ni l'autre.",
+    "tip": "Les lettres se suivent dans la table ASCII : on peut tester cara >= 'A' && cara <= 'Z'."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "recherche-dichotomique.c": {
+    "title": "Exercice 104 : recherche dichotomique",
+    "desc": "Recherche d'un nombre dans un tableau trie en coupant la zone de recherche en deux a chaque coup.",
+    "tip": "La dichotomie ne marche que sur un tableau trie."
+  }
+}

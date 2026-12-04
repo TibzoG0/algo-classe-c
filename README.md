@@ -1,23 +1,26 @@
 # Algos de la classe - Langage C
 
-Tous les exercices et algorithmes du cours de langage C, rangés par jour, avec pour chacun un petit résumé et un conseil.
+Tous les codes du cours de langage C, rangés par jour, et les exercices du cahier, rangés par feuille et par numéro. Chaque fichier a un petit résumé et un conseil.
 
 **Site en ligne : https://tibzog0.github.io/algo-classe-c/**
 
-Le site se met à jour tout seul : il suffit d'ajouter ou de modifier des fichiers dans le dossier `algos/` (voir plus bas).
+Sur le site, l'explorateur ressemble à celui de Visual Studio, et chaque programme peut être modifié et exécuté directement dans la page (bouton **Exécuter**, avec une zone pour taper les entrées clavier).
+
+Le site se met à jour tout seul : il suffit d'ajouter ou de modifier des fichiers dans `algos/` ou `exercices/` (voir plus bas).
 
 ---
 
 ## Sommaire
 
 1. [Les algos par jour](#les-algos-par-jour)
-2. [Ajouter ou modifier du code (depuis GitHub, sans rien installer)](#ajouter-ou-modifier-du-code-depuis-github-sans-rien-installer)
-3. [Les règles de nommage](#les-règles-de-nommage)
-4. [Ajouter un résumé et un conseil (optionnel)](#ajouter-un-résumé-et-un-conseil-optionnel)
-5. [Avec Git sur ton PC](#avec-git-sur-ton-pc)
-6. [Compiler et lancer un algo](#compiler-et-lancer-un-algo)
-7. [L'astuce du prof : penser « tant que », pas « jusqu'à »](#lastuce-du-prof--penser--tant-que--pas--jusquà-)
-8. [Organisation du dépôt](#organisation-du-dépôt)
+2. [Les exercices du cahier](#les-exercices-du-cahier)
+3. [Ajouter ou modifier du code (depuis GitHub, sans rien installer)](#ajouter-ou-modifier-du-code-depuis-github-sans-rien-installer)
+4. [Les règles de nommage](#les-règles-de-nommage)
+5. [Ajouter un résumé et un conseil (optionnel)](#ajouter-un-résumé-et-un-conseil-optionnel)
+6. [Avec Git sur ton PC](#avec-git-sur-ton-pc)
+7. [Compiler et lancer un algo](#compiler-et-lancer-un-algo)
+8. [L'astuce du prof : penser « tant que », pas « jusqu'à »](#lastuce-du-prof--penser--tant-que--pas--jusquà-)
+9. [Organisation du dépôt](#organisation-du-dépôt)
 
 ---
 
@@ -25,16 +28,56 @@ Le site se met à jour tout seul : il suffit d'ajouter ou de modifier des fichie
 
 <!-- Cette table est générée automatiquement par build.js : ne la modifie pas à la main. -->
 <!-- ALGOS:START -->
-| Jour | Thème | Nb | Algorithmes |
-|------|-------|----|-------------|
-| **4 décembre 2026** | Tableaux | 2 | `Tableau : menu avec tri`, `Tableau : menu complet` |
-| **4 décembre 2026** | Tableau modulaire | 5 | `Fonctions de gestion du tableau`, `Menu principal (projet modulaire)`, `Saisie clavier robuste (fonctions)`, `En-tête : prototypes de saisie`, `En-tête : prototypes du tableau` |
-| **30 novembre 2026** | Fonctions et procedures | 2 | `Mêmes fonctions, avec prototypes`, `Factorielle, sommes et proba (fonctions)` |
-| **17 novembre 2026** | TVA et conversion | 2 | `Calcul de TVA (menu)`, `Conversion base → décimal` |
-| **16 novembre 2026** | Binaire et bases | 3 | `Addition binaire`, `Base N → décimal`, `Binaire → décimal` |
-| **12 novembre 2026** | Boucles et jeux | 3 | `Jeu du juste prix`, `Min, max et occurrences`, `Table de multiplication` |
-| **6 novembre 2026** | Bases du C | 12 | `Types et variables`, `Division euclidienne et modulo`, `Cast / transtypage`, `Fonctions mathématiques (math.h)`, `Opérateurs logiques et booléens`, `Caractère : majuscule, minuscule ou autre`, `Pair ou impair`, `Calcul de l'IMC`, `Maximum de 4 nombres`, `Compteur avec pas`, `Série harmonique`, `Équation du second degré` |
+| Jour | Thème | Fichiers |
+|------|-------|----------|
+| **4 décembre 2026** | Tableaux | `tableau-menu-avec-tri.c`, `tableau-menu.c` |
+| **4 décembre 2026** | Tableau modulaire | `fonctions-tableau.c`, `menu-tableau-modulaire.c`, `saisie.c`, `saisie.h`, `tableau3.h` |
+| **30 novembre 2026** | Fonctions et procédures | `factorielle-avec-prototypes.c`, `factorielle-et-procedures.c` |
+| **17 novembre 2026** | TVA et conversion | `calcul-tva-multichoix.c`, `conversion-base-vers-decimal.c` |
+| **16 novembre 2026** | Binaire et bases | `addition-binaire.c`, `baseN-vers-decimal.c`, `binaire-vers-decimal.c` |
+| **12 novembre 2026** | Boucles et jeux | `juste-prix.c`, `min-max-occurrences.c`, `table-multiplication.c` |
+| **6 novembre 2026** | Bases du C | `01-types-et-variables.c`, `02-division-et-modulo.c`, `03-cast-transtypage.c`, `04-fonctions-math.c`, `05-operateurs-logiques.c`, `06-caractere-maj-min.c`, `07-pair-ou-impair.c`, `08-imc.c`, `09-maximum-4-nombres.c`, `10-compteur-avec-pas.c`, `11-serie-harmonique.c`, `12-equation-second-degre.c` |
 <!-- ALGOS:END -->
+
+---
+
+## Les exercices du cahier
+
+Les numéros sont ceux du cahier d'exercices (dossier `Cours/`). Un dossier par exercice, rangé dans le dossier de sa feuille.
+
+<!-- Cette table est générée automatiquement par build.js : ne la modifie pas à la main. -->
+<!-- EXOS:START -->
+| Exercice | Feuille | Fichiers |
+|----------|---------|----------|
+| **10 chercheur-d-or** | Feuille 1 · Entrées sorties | `chercheur-d-or.c` |
+| **11 bassin** | Feuille 1 · Entrées sorties | `bassin.c` |
+| **18 mecanique** | Feuille 1 · Entrées sorties | `mecanique.c` |
+| **21 absolu** | Feuille 2 · Conditionnelles | `absolu.c` |
+| **23 maximum** | Feuille 2 · Conditionnelles | `maximum.c` |
+| **31 caractere** | Feuille 3 · Conditionnelles imbriquées | `caractere.c` |
+| **36 imc** | Feuille 3 · Conditionnelles imbriquées | `imc.c` |
+| **40 compteurwhile** | Feuille 4 · Itératives et répétitives | `compteurwhile.c` |
+| **43 saisiecontroleewhile** | Feuille 4 · Itératives et répétitives | `saisie-controlee-while.c` |
+| **44 saisiecontroleedowhile** | Feuille 4 · Itératives et répétitives | `saisie-controlee-do-while.c` |
+| **46 minmax** | Feuille 4 · Itératives et répétitives | `minmax.c` |
+| **47 justeprix** | Feuille 4 · Itératives et répétitives | `juste-prix.c` |
+| **48 tablewhile** | Feuille 4 · Itératives et répétitives | `table-while.c` |
+| **49 integrale** | Feuille 4 · Itératives et répétitives | `integrale.c` |
+| **412 base2to10** | Feuille 4 · Itératives et répétitives | `base2-vers-base10.c` |
+| **412 basento10** | Feuille 4 · Itératives et répétitives | `baseN-vers-base10.c` |
+| **414 sommebinaire** | Feuille 4 · Itératives et répétitives | `somme-binaire.c` |
+| **50 tvamultichoix** | Feuille 5 · Structures de choix | `tva-multichoix.c` |
+| **51 factosomme** | Feuille 5 · Structures de choix | `factosomme.c` |
+| **52 jeu-de-des** | Feuille 5 · Structures de choix | `jeu-de-des.c` |
+| **53 format-date** | Feuille 5 · Structures de choix | `format-date.c` |
+| **54 operlit** | Feuille 5 · Structures de choix | `operation-litterale.c` |
+| **55 operlit2** | Feuille 5 · Structures de choix | `operation-litterale-2.c` |
+| **63 automodif** | Feuille 6 · Boucles | `automodif.c` |
+| **74 balle** | Feuille 7 · Modules et procédures | `balle.c` |
+| **79 science** | Feuille 7 · Modules et procédures | `science.c`, `science.h` |
+| **100 exotableaupoint** | Feuille 10 · Tableaux tris et recherches | `exo-tableau.c` |
+| **104 tribulleseqetdico** | Feuille 10 · Tableaux tris et recherches | `recherche-dichotomique.c` |
+<!-- EXOS:END -->
 
 ---
 
@@ -70,6 +113,17 @@ Autre méthode : sur ton PC, prépare un dossier `2026-12-11_recursivite` avec t
 3. Fais tes modifications.
 4. Clique sur **Commit changes**.
 
+### Cas 4 : ajouter un exercice du cahier
+
+1. Ouvre le dossier [`exercices/`](exercices/), puis le dossier de la feuille (par exemple `feuille-04_iteratives-et-repetitives`).
+   Si la feuille n'existe pas encore, crée-la comme au cas 1 : `feuille-08_recursivite/80_demorecurs/demo-recursivite.c`
+2. Clique sur **Add file**, puis **Create new file**.
+3. Tape le numéro et le nom de l'exercice, puis `/`, puis le nom du fichier.
+   Exemple : `45_repetracine/repet-racine.c`
+4. Colle ton code, puis **Commit changes**.
+
+Si l'exercice existe déjà, tu peux ajouter ta version dans le même dossier avec un autre nom de fichier, par exemple `minmax-version-hugo.c`.
+
 ### Et après ?
 
 Il n'y a rien d'autre à faire. 1 à 2 minutes plus tard, le site et le tableau ci-dessus sont à jour.
@@ -78,7 +132,7 @@ Pour suivre : onglet **Actions** en haut du dépôt. Un rond vert = c'est en lig
 ### Ce qu'il ne faut pas toucher
 
 - Le dossier `site/` et le fichier `build.js` : ils fabriquent le site, tout est automatique.
-- Le tableau « Les algos par jour » de ce README : il est réécrit à chaque mise à jour.
+- Les tableaux « Les algos par jour » et « Les exercices du cahier » de ce README : il est réécrit à chaque mise à jour.
 - Le dossier `.github/` : c'est ce qui publie le site.
 
 ---
@@ -96,6 +150,10 @@ Pour suivre : onglet **Actions** en haut du dépôt. Un rond vert = c'est en lig
 | `2026-12-11_recursivite` | `11-12-2026_recursivite` | la date doit commencer par l'année |
 | `2026-12-11_tri-a-bulles` | `2026-12-11 Tri à bulles` | pas d'espaces ni d'accents |
 | `2026-12-11_pointeurs` | `pointeurs` | sans date, le dossier n'apparaît pas sur le site |
+
+**Dossier d'une feuille d'exercices :** `feuille-NN_theme`, par exemple `feuille-04_iteratives-et-repetitives` (numéro de la feuille sur 2 chiffres).
+
+**Dossier d'un exercice :** `NUM_nom`, avec le numéro du cahier puis le nom, par exemple `46_minmax` ou `412_base2to10`.
 
 **Fichiers :** en minuscules, mots séparés par des tirets, extension `.c` ou `.h`.
 Exemple : `recherche-dichotomique.c`. Évite les noms comme `main.c` ou `Source.c` : sur le site, on ne saurait pas ce que c'est.
@@ -143,7 +201,14 @@ Si Node.js est installé, `node build.js` permet de voir le site en local (ouvre
 
 ## Compiler et lancer un algo
 
-Sur le site, le bouton **Ouvrir dans un compilateur** ouvre le code dans Compiler Explorer, prêt à compiler.
+Sur le site, ouvre le fichier puis clique sur **Exécuter** (ou Ctrl + Entrée) :
+
+- si le programme utilise `scanf`, tape d'abord les valeurs dans la zone **Entrées clavier**, une par ligne, dans l'ordre où le programme les demande ;
+- pour un menu, termine par le choix « Quitter », sinon le programme tourne dans le vide et finit par être arrêté ;
+- **Modifier** permet de changer le code pour tester une idée : rien n'est enregistré sur GitHub, et **Code d'origine** remet le code de départ ;
+- les programmes qui utilisent `windows.h` (comme la balle de l'exercice 74) ne marchent que dans Visual Studio.
+
+Le code est compilé par Compiler Explorer (gcc 14.2). Le bouton **Ouvrir dans Compiler Explorer** ouvre le même code sur leur site.
 
 Sur ton PC, avec gcc :
 
@@ -179,13 +244,16 @@ Dans le doute, écris simplement `while (!(condition))`.
 
 ```
 algo-classe-c/
-├── algos/                     les algorithmes, un dossier par jour
+├── algos/                     les codes vus en cours, un dossier par jour
 │   └── AAAA-MM-JJ_theme/
 │       ├── *.c, *.h           le code
 │       └── descriptions.json  résumés et conseils (optionnel)
+├── exercices/                 les exercices du cahier
+│   └── feuille-NN_theme/
+│       └── NUM_nom/           un dossier par exercice (.c, .h, descriptions.json)
 ├── Cours/                     supports du cours (PDF, Word, memento...)
 ├── site/                      le site web (généré, ne pas modifier)
-├── build.js                   fabrique le site et le tableau du README
+├── build.js                   fabrique le site et les tableaux du README
 └── .github/workflows/         publication automatique du site
 ```
 

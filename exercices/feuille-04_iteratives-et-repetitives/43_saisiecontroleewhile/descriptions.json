@@ -1,0 +1,7 @@
+{
+  "saisie-controlee-while.c": {
+    "title": "Exercice 43 : saisie controlee (while)",
+    "desc": "Redemande un nombre tant qu'il n'est pas compris entre 1 et 10, avec un while.",
+    "tip": "Avec un while, il faut faire une premiere saisie avant la boucle."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "saisie-controlee-do-while.c": {
+    "title": "Exercice 44 : saisie controlee (do while)",
+    "desc": "Meme chose que l'exercice 43, mais avec un do ... while.",
+    "tip": "Le do ... while s'execute au moins une fois : plus besoin de saisie avant la boucle."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "balle.c": {
+    "title": "Exercice 74 : balle de ping-pong",
+    "desc": "Une balle 'O' rebondit sur les bords de l'ecran (110 colonnes, 24 lignes) et s'arrete apres 1300 deplacements.",
+    "tip": "Utilise windows.h : il faut le lancer dans Visual Studio, pas dans un compilateur en ligne."
+  }
+}
