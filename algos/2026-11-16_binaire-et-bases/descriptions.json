@@ -1,0 +1,17 @@
+{
+  "binaire-vers-decimal.c": {
+    "title": "Binaire → décimal",
+    "desc": "Convertit une chaîne binaire en nombre décimal (somme des bits × 2^position), avec vérification que la saisie ne contient que des 0 et des 1.",
+    "tip": "binaire[i] - 48 convertit le caractère '1' en entier 1 (48 est le code ASCII de '0')."
+  },
+  "baseN-vers-decimal.c": {
+    "title": "Base N → décimal",
+    "desc": "Généralise la conversion précédente à n'importe quelle base saisie par l'utilisateur.",
+    "tip": "Fonctionne pour les bases ≤ 10 ; au-delà il faudrait gérer les chiffres-lettres A, B, C…"
+  },
+  "addition-binaire.c": {
+    "title": "Addition binaire",
+    "desc": "Additionne deux nombres binaires bit à bit, de droite à gauche, en gérant la retenue.",
+    "tip": "La retenue vaut 1 quand la somme d'une colonne atteint 2 ou 3 ; le code suppose les deux nombres de même longueur."
+  }
+}

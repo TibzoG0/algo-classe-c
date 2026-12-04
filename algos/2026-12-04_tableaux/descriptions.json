@@ -1,0 +1,12 @@
+{
+  "tableau-menu.c": {
+    "title": "Tableau : menu complet",
+    "desc": "Remplit un tableau de 50 valeurs aléatoires et propose un menu : nième élément, nombres pairs, somme, min/max, insertion en queue, nombres premiers, échange de deux cases.",
+    "tip": "Dans certains printf, &d est une faute de frappe pour %d — à corriger pour un affichage correct."
+  },
+  "tableau-menu-avec-tri.c": {
+    "title": "Tableau : menu avec tri",
+    "desc": "Même menu que l'exercice précédent, complété par une fonction swapper() et un tri par sélection (choix 8).",
+    "tip": "Le tri réutilise swapper(i, j, element) : factoriser l'échange dans une fonction évite les répétitions."
+  }
+}

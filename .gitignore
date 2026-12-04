@@ -1,0 +1,9 @@
+# Système
+.DS_Store
+Thumbs.db
+
+# Exécutables compilés
+*.exe
+*.o
+*.out
+a.out

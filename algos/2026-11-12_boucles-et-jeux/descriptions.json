@@ -1,0 +1,17 @@
+{
+  "juste-prix.c": {
+    "title": "Jeu du juste prix",
+    "desc": "Devine un nombre tiré au hasard entre 1 et 1000 : le programme indique « trop grand » / « trop petit » et compte le nombre de coups.",
+    "tip": "Appelle srand(time(NULL)) une seule fois au début pour un tirage différent à chaque lancement."
+  },
+  "min-max-occurrences.c": {
+    "title": "Min, max et occurrences",
+    "desc": "Saisit des nombres (0–20) et détermine le plus grand, le plus petit, et combien de fois chacun apparaît.",
+    "tip": "Initialise maxi au plus bas et mini au plus haut possible pour que la première valeur les remplace."
+  },
+  "table-multiplication.c": {
+    "title": "Table de multiplication",
+    "desc": "Affiche la table d'un nombre (1–15) jusqu'à un rang choisi par l'utilisateur.",
+    "tip": "La condition de contrôle while(table < 1 && table > 15) est toujours fausse : utilise || pour vraiment rejeter les saisies hors [1 ; 15]."
+  }
+}

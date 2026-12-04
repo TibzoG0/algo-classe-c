@@ -1,0 +1,62 @@
+{
+  "01-types-et-variables.c": {
+    "title": "Types et variables",
+    "desc": "Découverte des types de base (int, long, float, double, char, chaîne) et de la correspondance caractère ↔ code ASCII. Montre l'affectation, l'incrémentation et l'arithmétique sur un caractère.",
+    "tip": "Un char tient sur 1 octet : 'A' + 3 donne 'D', car on manipule en réalité son code ASCII (65 → 68)."
+  },
+  "02-division-et-modulo.c": {
+    "title": "Division euclidienne et modulo",
+    "desc": "Différence entre division entière (32/10 = 3) et division décimale (32.0/10 = 3.2), et récupération du reste avec l'opérateur %.",
+    "tip": "Dès qu'un seul opérande est un flottant (ex. 32.0), toute la division devient décimale."
+  },
+  "03-cast-transtypage.c": {
+    "title": "Cast / transtypage",
+    "desc": "Forcer le type d'une variable : (float)x / y pour obtenir un résultat décimal au lieu d'une division entière.",
+    "tip": "7/5 vaut 1 en entier ; écris (float)7 / 5 pour obtenir 1.4."
+  },
+  "04-fonctions-math.c": {
+    "title": "Fonctions mathématiques (math.h)",
+    "desc": "Trigonométrie (sin, cos, tan, acos, asin), puissance, racine carrée, min/max, arrondis (ceil, floor) et constante M_PI.",
+    "tip": "Pense à compiler avec -lm pour lier la bibliothèque mathématique."
+  },
+  "05-operateurs-logiques.c": {
+    "title": "Opérateurs logiques et booléens",
+    "desc": "En C il n'existe pas de vrai booléen : une comparaison renvoie 0 (faux) ou 1 (vrai). Usage de <, >, ==, !=, &&, ||, !.",
+    "tip": "Un test comme x >= y peut s'afficher directement avec %d : il vaut 0 ou 1."
+  },
+  "06-caractere-maj-min.c": {
+    "title": "Caractère : majuscule, minuscule ou autre",
+    "desc": "Teste si un caractère saisi est une lettre majuscule (A–Z), minuscule (a–z) ou quelconque, par comparaison de codes ASCII.",
+    "tip": "Les intervalles 'A'..'Z' et 'a'..'z' se testent directement car les codes ASCII se suivent."
+  },
+  "07-pair-ou-impair.c": {
+    "title": "Pair ou impair",
+    "desc": "Détermine la parité d'un entier à l'aide du modulo 2.",
+    "tip": "a % 2 == 0 → pair. C'est le test de parité le plus courant."
+  },
+  "08-imc.c": {
+    "title": "Calcul de l'IMC",
+    "desc": "Calcule l'Indice de Masse Corporelle (poids / taille²) et affiche la catégorie correspondante (maigre, normal, surpoids…).",
+    "tip": "pow(taille, 2) a besoin de math.h et de l'option -lm à la compilation."
+  },
+  "09-maximum-4-nombres.c": {
+    "title": "Maximum de 4 nombres",
+    "desc": "Trouve le plus grand de quatre valeurs par comparaisons successives (deux max partiels puis le max final).",
+    "tip": "Découper en max1 / max2 puis max évite d'empiler trop de conditions imbriquées."
+  },
+  "10-compteur-avec-pas.c": {
+    "title": "Compteur avec pas",
+    "desc": "Affiche les valeurs entre deux bornes avec un pas donné, dans les deux sens (croissant ou décroissant).",
+    "tip": "abs(pas) garantit un pas positif ; on choisit ensuite le sens selon l'ordre des bornes."
+  },
+  "11-serie-harmonique.c": {
+    "title": "Série harmonique",
+    "desc": "Calcule la somme 1 + 1/2 + 1/3 + … + 1/n avec une boucle for et une saisie contrôlée (n ≥ 1).",
+    "tip": "Déclare i en float dans la boucle pour que 1/i reste une division décimale."
+  },
+  "12-equation-second-degre.c": {
+    "title": "Équation du second degré",
+    "desc": "Résout ax² + bx + c = 0 : calcul du discriminant delta, puis des racines x1 et x2, ou message si pas de solution réelle.",
+    "tip": "Si delta < 0, aucune racine réelle — teste-le avant d'appeler sqrt."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "factorielle-et-procedures.c": {
+    "title": "Factorielle, sommes et proba (fonctions)",
+    "desc": "Menu illustrant fonctions et procédures : factorielle, somme d'une suite, somme des pairs/impairs, et calcul d'une probabilité (combinaison).",
+    "tip": "Une fonction renvoie une valeur (factorielle) ; une procédure (void) agit sans rien renvoyer."
+  },
+  "factorielle-avec-prototypes.c": {
+    "title": "Mêmes fonctions, avec prototypes",
+    "desc": "Version identique à la précédente, mais avec les prototypes déclarés en haut et les définitions placées après le main — la bonne pratique.",
+    "tip": "Déclarer les prototypes avant main permet de définir les fonctions dans n'importe quel ordre."
+  }
+}

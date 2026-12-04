@@ -1,0 +1,12 @@
+{
+  "conversion-base-vers-decimal.c": {
+    "title": "Conversion base → décimal",
+    "desc": "Convertit une valeur d'une base quelconque vers le décimal, avec re-saisie automatique si un chiffre dépasse la base.",
+    "tip": "strlen(valeur) ne doit être calculé qu'après la saisie : garde bien le calcul qui suit le scanf."
+  },
+  "calcul-tva-multichoix.c": {
+    "title": "Calcul de TVA (menu)",
+    "desc": "Calcule un prix TTC selon un taux de TVA choisi dans un menu (5,5 % / 20 % / 33 %), avec gestion des erreurs de saisie.",
+    "tip": "Un switch sur une variable « erreur » sépare proprement le calcul, l'erreur et la sortie."
+  }
+}
