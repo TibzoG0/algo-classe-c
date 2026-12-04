@@ -2,7 +2,7 @@
 // Génère le site et la table du README à partir des dossiers algos/.
 // Pour ajouter un cours : dépose un dossier algos/AAAA-MM-JJ_theme/ avec des .c
 // (et un descriptions.json optionnel), puis relance ce script (ou push : l'Action le fait).
-// Les fichiers .c ne sont JAMAIS modifiés : ils sont seulement lus (en latin1, pour les accents).
+// Les fichiers .c ne sont JAMAIS modifiés : ils sont seulement lus (en UTF-8 ou latin1, détecté automatiquement).
 
 const fs = require("fs");
 const path = require("path");
@@ -55,7 +55,10 @@ const days = dayDirs.map(dir => {
     .filter(f => f.endsWith(".c") || f.endsWith(".h"))
     .sort()
     .map(f => {
-      const code = fs.readFileSync(path.join(full, f), "latin1"); // accents -> UTF-8 à l'écriture
+      // UTF-8 (fichiers créés sur GitHub) sinon latin1 (Visual Studio / Windows) : les accents restent lisibles.
+      const buf = fs.readFileSync(path.join(full, f));
+      let code = buf.toString("utf8");
+      if (code.includes("\uFFFD")) code = buf.toString("latin1");
       const m = meta[f] || {};
       return {
         file: f,
