@@ -4,7 +4,7 @@
 
 int main()
 {
-        int element[100],choix =0, dernier, valeur, indice;
+        int element[100],choix =0, dernier, valeur, indice, place;
         // initialise le tableau avec 50 entiers aléatoires de 1 à 1000
         init(element, &dernier);
 
@@ -35,22 +35,39 @@ int main()
             afficheelem(element, dernier);
             break ;
         case 2 :
-            printf("Entre une nouvelle valeur");
+            printf("Entre une nouvelle valeur : ");
             scanf("%d", &valeur);
             inserer(valeur, element, &dernier);
 
             break ;
         case 3 :
-            printf("Entre indice d'une valeur");
+            printf("Entre indice d'une valeur  : ");
             scanf("%d", &indice);
+            //procedure
             supprimer(indice, element, &dernier);
 
             break ;
         case 4 :
+            printf("Entre une nouvelle valeur : ");
+            scanf("%d", &valeur);
+            //fonction
+            place = cherche(valeur, element, dernier);
+            if(place == -1)
+               printf("la valeur %d est inexistante \n\n", valeur);
+            else
+               printf("La place de %d est : %d\n\n", valeur, place);
 
             break ;
         case 5 :
+            printf("Entre une nouvelle valeur : ");
+            scanf("%d", &valeur);
+            //fonction
+            place = recherchedico(element,valeur,dernier);
 
+            if(element[place] != valeur)
+               printf("la valeur %d est inexistante \n\n", valeur);
+            else
+               printf("La place de %d est : %d\n\n", valeur, place);
             break ;
         case 6 :
             lister(element, dernier);

@@ -1,13 +1,13 @@
 {
   "menu-tableau-modulaire.c": {
     "title": "Menu principal (projet modulaire)",
-    "desc": "Programme principal d'un projet « tableau » réparti sur plusieurs fichiers : il inclut tableau3.h et appelle les fonctions définies ailleurs (init, trier, insérer, supprimer, lister…).",
+    "desc": "Programme principal d'un projet « tableau » réparti sur plusieurs fichiers : il inclut tableau3.h et appelle les fonctions définies ailleurs (init, trier, insérer, supprimer, lister, recherche séquentielle et recherche dichotomique).",
     "tip": "Compile les deux .c ensemble : gcc menu-tableau-modulaire.c fonctions-tableau.c -o prog"
   },
   "fonctions-tableau.c": {
     "title": "Fonctions de gestion du tableau",
-    "desc": "Les définitions des fonctions du projet : remplissage aléatoire (init), tri par sélection (trier), insertion triée, suppression avec compression, et affichage.",
-    "tip": "L'insertion décale les éléments pour garder le tableau trié ; swapper() factorise l'échange de deux cases."
+    "desc": "Les définitions des fonctions du projet : remplissage aléatoire (init), tri par sélection (trier), insertion triée, suppression avec compression, affichage, recherche séquentielle (cherche) et recherche dichotomique (recherchedico).",
+    "tip": "La recherche dichotomique est bien plus rapide que la séquentielle, mais elle exige que le tableau soit déjà trié."
   },
   "tableau3.h": {
     "title": "En-tête : prototypes du tableau",

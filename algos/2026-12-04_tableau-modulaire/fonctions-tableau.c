@@ -78,6 +78,42 @@ void supprimer(int indice,int element[],int *dernier)
         element[i]= element[i+1];
     *dernier = *dernier - 1;
 }
+int cherche(int valeur, int element[], int dernier)
+{
+    int index = 0;
+    while(valeur != element[index] && index <= dernier)
+    {
+        index++;
+    }
+    if(index > dernier)
+        index = -1;
+    return(index);
+}
 
+int recherchedico(int tableau[], int valeur,int dernier)
+{
 
+  int milieu;
+  int debut = 0;
+  int fin = dernier;
+  milieu = (fin - debut)/2;
+  while( debut != fin && debut != fin -1)
+  {
+      if( valeur >= tableau[milieu])
+          {
+              debut = milieu ;
+              milieu = ((fin - debut)/2)+milieu;
+          }
+      else
+          {
+          fin = milieu;
+          milieu = ((fin - debut)/2)+debut;
+          };
+
+  }
+    if(tableau[milieu]!=valeur)
+        milieu = -1;
+
+  return(milieu);
+}
 
